@@ -1,1 +1,0 @@
-This artwork was made by Caden Mitchell
